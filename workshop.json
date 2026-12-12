@@ -1,0 +1,9 @@
+{
+  "repository": "kikiriky-hue/gdg-jakarta-agent-orchestration",
+  "owner": "kikiriky-hue",
+  "issues": {
+    "capacity": { "url": "https://github.com/kikiriky-hue/gdg-jakarta-agent-orchestration/issues/1", "sourceUrl": "https://github.com/RaihanParl/gdg-jakarta-agent-orchestration/issues/1", "path": "issues/01-capacity.md" },
+    "attendees": { "url": "https://github.com/kikiriky-hue/gdg-jakarta-agent-orchestration/issues/2", "sourceUrl": "https://github.com/RaihanParl/gdg-jakarta-agent-orchestration/issues/2", "path": "issues/02-attendees.md" },
+    "summary": { "url": "https://github.com/kikiriky-hue/gdg-jakarta-agent-orchestration/issues/3", "sourceUrl": "https://github.com/RaihanParl/gdg-jakarta-agent-orchestration/issues/3", "path": "issues/03-summary.md" }
+  }
+}
